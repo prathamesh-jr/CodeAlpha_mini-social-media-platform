@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sleek Social - Mini Platform</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="app-container">
+        <aside class="sidebar left-sidebar">
+            <div class="brand">🚀 SleekSocial</div>
+            
+            <div class="card profile-card">
+                <h3>Active Account</h3>
+                <div class="current-profile-ui">
+                    <img id="current-avatar" src="me_animatedprofile.png" alt="Avatar">
+                    <h2 id="current-username">@scorlet</h2>
+                    <p id="current-bio">Hey I am a Full Stack Web Devloper.</p>
+                </div>
+                
+                <hr class="divider">
+                
+                <form id="profile-form">
+                    <h4>Create / Switch Profile</h4>
+                    <input type="text" id="username-input" placeholder="Username (e.g., alex)" required>
+                    <input type="text" id="bio-input" placeholder="Short bio...">
+                    <button type="submit" class="btn btn-primary">Save Profile</button>
+                </form>
+            </div>
+        </aside>
+
+        <main class="feed-container">
+            <div class="card compose-card">
+                <form id="post-form">
+                    <textarea id="post-input" placeholder="What's happening on your mind?" rows="3" required></textarea>
+                    <div class="compose-actions">
+                        <button type="submit" class="btn btn-accent" id="post-btn" disabled>Publish Post</button>
+                    </div>
+                </form>
+            </div>
+
+            <div id="feed-stream">
+                <div class="loading-state">Initial loading or no posts available yet...</div>
+            </div>
+        </main>
+
+        <aside class="sidebar right-sidebar">
+            <div class="card directory-card">
+                <h3>Discover Creators</h3>
+                <div id="users-directory">
+                    </div>
+            </div>
+        </aside>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
